@@ -4,6 +4,8 @@
 
 
 ## The talk
+The talk recording [can be found here](https://www.youtube.com/watch?v=ku_XZXs4yKw).
+
 The slide deck for this talk can be found [here](assets/slide-deck.pdf).
 
 The demos and slide source for this talk live in [pellared/otel-env-car-talk](https://github.com/pellared/otel-env-car-talk).
