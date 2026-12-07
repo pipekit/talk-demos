@@ -57,18 +57,22 @@ This repo contains demos from ArgoCon, KubeCon, Open Source Summit, and Observab
 
 ---
 
-## Argo Workflows Support
+## Help and support
 
-Pipekit’s team of Argo experts provide professional support for companies using Argo Workflows. Pipekit's Argo contributors help platform teams optimize pipeline performance, squash upstream bugs, and make faster technical decisions. Learn more at [pipekit.io/services](https://pipekit.io/services?utm_campaign=talk-demos).
+### Argo Workflows support
 
-For more information about Argo Workflows, please see the following resources:
+[Pipekit](https://pipekit.io/?utm_campaign=talk-demos) employs maintainers of Argo Workflows, including a project lead maintainer (see the [Argo maintainers list](https://github.com/argoproj/argoproj/blob/main/MAINTAINERS.md)).
+Our team provides professional support for companies running Argo Workflows: we help platform teams tune pipeline performance, fix upstream bugs, and make faster technical decisions.
+Learn more at [pipekit.io/services](https://pipekit.io/services?utm_campaign=talk-demos).
 
-* [The Argo Workflows Documentation](https://argoproj.github.io/argo-workflows/)
-* [The Argo Workflows GitHub Repository](https://github.com/argoproj/argo-workflows/)
-* [The Argo Workflows Slack Channel](https://cloud-native.slack.com/archives/C01QW9QSSSK)
+For the open source project:
 
----
+* [Argo Workflows documentation](https://argo-workflows.readthedocs.io/)
+* [Argo Workflows on GitHub](https://github.com/argoproj/argo-workflows)
+* [Join the Argo Slack](https://argoproj.github.io/community/join-slack)
 
-## About Pipekit
+### About Pipekit
 
-Pipekit is the control plane for Argo Workflows. Platform teams use Pipekit to manage data & CI pipelines at scale, while giving developers self-serve access to Argo. Pipekit's unified logging view, Workflow Metrics dashboards, enterprise-grade RBAC and multi-cluster management capabilities lower maintenance costs for platform teams while delivering a superior devex for Argo users. Sign up for a 30-day free trial at [pipekit.io/signup](https://pipekit.io/signup?utm_campaign=talk-demos).
+Pipekit is the control plane for Argo Workflows.
+Platform teams use Pipekit to manage data and CI pipelines at scale, while giving developers self-serve access to Argo.
+Try it at [pipekit.io/signup](https://pipekit.io/signup?utm_campaign=talk-demos).
